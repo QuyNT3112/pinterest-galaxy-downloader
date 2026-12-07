@@ -1,0 +1,8 @@
+requests
+pillow
+numpy
+opencv-python
+torch
+transformers>=4.40.0
+sentencepiece
+protobuf>=7.36.2
